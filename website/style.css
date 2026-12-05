@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+body {
+    background-color: #FBA0E3;
+    font-family: 'IBM Plex Serif', serif;
+}
+
+p {
+    color: rgb(255, 255, 255);
+}
+
+p {
+    text-align: center;
+}
+
+
+h1 {
+    color: rgb(255, 255, 255)
+}
+
+h1 {
+    text-align: center;
+}
+
+ .video-container {
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;     /* Centers vertically */
+    height: 100vh;           /* Optional: makes container full screen height */
+  }
+  
